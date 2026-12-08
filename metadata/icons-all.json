@@ -1,6 +1,6 @@
 {
   "name": "clxiso 图标库",
-  "description": "SyncHub 公共图标库，共 217 张图标",
+  "description": "SyncHub 公共图标库，共 220 张图标",
   "icons": [
     {
       "name": "00b50f6f55e19c2d5e29bc9de2e723f1d92f87cd934d610f59d3ee7bcd5e7aec",
@@ -395,6 +395,10 @@
       "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/6794bcc20f85eadc2e9a898fded781eb4a0e984db3e697bd1714c88d9caf4d25.png"
     },
     {
+      "name": "67ceec8721b97f5b99bc723479c041604c7e3be3eddaac0d67a9fd72d2a86d16",
+      "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/67ceec8721b97f5b99bc723479c041604c7e3be3eddaac0d67a9fd72d2a86d16.jpg"
+    },
+    {
       "name": "6854e15ccf7895c24fd64e3fa5ec1a291c0543a782333d98ca153dab9dc3d691",
       "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/6854e15ccf7895c24fd64e3fa5ec1a291c0543a782333d98ca153dab9dc3d691.png"
     },
@@ -509,6 +513,10 @@
     {
       "name": "802c2d10372b8b6751d4fa618b4278808063564a10f1bb42432168f1375f4746",
       "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/802c2d10372b8b6751d4fa618b4278808063564a10f1bb42432168f1375f4746.png"
+    },
+    {
+      "name": "812d2a4bce43cb2c55116b3c9a1717d8ad50c7570364348aca529295e4670d2a",
+      "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/812d2a4bce43cb2c55116b3c9a1717d8ad50c7570364348aca529295e4670d2a.jpg"
     },
     {
       "name": "83e218120905b185bb3540498d4bfbdc5103961169c52fde2eb3915ee208a29b",
@@ -865,6 +873,10 @@
     {
       "name": "fb1d6252b9c5ec17bd24c547ae4a364868e24be9acd2944a70a1dac1f22867a5",
       "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/fb1d6252b9c5ec17bd24c547ae4a364868e24be9acd2944a70a1dac1f22867a5.png"
+    },
+    {
+      "name": "fd08290ad7e4f92d89a08760b19cdc839a94c6d79887681d4feceebbb23f3fa5",
+      "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/fd08290ad7e4f92d89a08760b19cdc839a94c6d79887681d4feceebbb23f3fa5.jpg"
     },
     {
       "name": "fdbd8de744919674269ae4aa55d3b656c3734d4f3e4e30f6fce30d5de61905c0",
