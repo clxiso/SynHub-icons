@@ -1,6 +1,6 @@
 {
   "name": "clxiso 图标库",
-  "description": "SyncHub 公共图标库，共 261 张图标",
+  "description": "SyncHub 公共图标库，共 262 张图标",
   "icons": [
     {
       "name": "00b50f6f55e19c2d5e29bc9de2e723f1d92f87cd934d610f59d3ee7bcd5e7aec",
@@ -733,6 +733,10 @@
     {
       "name": "ac280de6528135a095398ac105d7c465e2dbcf97781de11d1d3d3ee03556625d",
       "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/ac280de6528135a095398ac105d7c465e2dbcf97781de11d1d3d3ee03556625d.png"
+    },
+    {
+      "name": "ac63843a4fcc443d83a664e0b76218d16c7e095483e7782f1b12645be272c0a3",
+      "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/ac63843a4fcc443d83a664e0b76218d16c7e095483e7782f1b12645be272c0a3.jpg"
     },
     {
       "name": "aca555265aee7f3d89d169336f6f9536b9cc5ae1aff8998f699839219adf25dd",
