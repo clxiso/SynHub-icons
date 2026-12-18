@@ -1,6 +1,6 @@
 {
   "name": "clxiso 图标库",
-  "description": "SyncHub 公共图标库，共 262 张图标",
+  "description": "SyncHub 公共图标库，共 264 张图标",
   "icons": [
     {
       "name": "00b50f6f55e19c2d5e29bc9de2e723f1d92f87cd934d610f59d3ee7bcd5e7aec",
@@ -85,6 +85,10 @@
     {
       "name": "0de21f6b3f5078d38d811471e8c324f17c6f803547afc06272c623f92c450550",
       "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/0de21f6b3f5078d38d811471e8c324f17c6f803547afc06272c623f92c450550.png"
+    },
+    {
+      "name": "0e06aa44ae6e56fc2c80ca595abd3ba26afdc5a44895dba7e78abd261acee3f9",
+      "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/0e06aa44ae6e56fc2c80ca595abd3ba26afdc5a44895dba7e78abd261acee3f9.jpg"
     },
     {
       "name": "0e70745fae2ce90a8033d0e861f663911e5150de25eb0d5643e6cbfcff2e162d",
@@ -657,6 +661,10 @@
     {
       "name": "991681b92d4781d41cf90b149b42a244b021b54aebaf9fe525cab4d3bebbcde8",
       "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/991681b92d4781d41cf90b149b42a244b021b54aebaf9fe525cab4d3bebbcde8.png"
+    },
+    {
+      "name": "9a844dd8ad1fbc36627b6cdafd5d5d4085ec8ff4c1ef39987b6cf28aa392fd5d",
+      "url": "https://raw.githubusercontent.com/clxiso/SynHub-icons/main/icons/9a844dd8ad1fbc36627b6cdafd5d5d4085ec8ff4c1ef39987b6cf28aa392fd5d.jpg"
     },
     {
       "name": "9a98a2627cc44b9985b8e825e1586b348a892a3b9636831de37d306739da12c7",
